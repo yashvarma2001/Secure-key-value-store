@@ -1,0 +1,12 @@
+go 1.23.0
+
+use (
+	.
+	./types
+	./crypto_utils
+	./server
+	./client
+	./network
+	./auth_utils
+	./access_utils
+)
